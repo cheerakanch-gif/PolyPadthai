@@ -1,0 +1,45 @@
+<section class="market pm" id="market" aria-labelledby="mktH">
+  <div class="wrap">
+    <div class="pm-top">
+      <div class="pm-title">
+        <svg width="34" height="34" viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="#3B5BF6" stroke-width="4" stroke-linejoin="round"><path d="M6 12 50 6v44L6 44Z"/><path d="M6 28h44"/></g></svg>
+        <h2 id="mktH">Poly Padthai</h2>
+        <span class="pm-tag">Play money</span>
+      </div>
+      <label class="pm-search"><span class="sr">Search markets</span>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="mkSearch" type="search" placeholder="Search drama markets…" autocomplete="off"></label>
+      <div class="mk-sum" id="mkSum" aria-live="polite"></div>
+    </div>
+    <nav class="pm-cats" id="mkCats" aria-label="Market categories"></nav>
+    <p class="mk-status" id="mkStatus" role="status"></p>
+
+    <div class="pm-layout">
+      <div class="pm-main" id="mkMain"></div>
+      <aside class="pm-side">
+        <div id="mkTicket"></div>
+        <div class="pm-card">
+          <h3>Top traders</h3>
+          <ol class="mk-board" id="mkBoard"></ol>
+          <p class="mk-fine">Net worth = cash + what your shares would sell for now. Traders appear as anonymous IDs.</p>
+        </div>
+        <div class="pm-card">
+          <h3>How it works</h3>
+          <ul class="mk-how">
+            <li>Everyone starts with 1,000 baht of play money.</li>
+            <li>Buy <b>Yes</b> or <b>No</b>. A winning share pays 1 baht; a losing share pays 0.</li>
+            <li>Prices are in satang: 100 satang = 1 baht, so a 55-satang price means a 55% chance.</li>
+            <li>The price is the crowd's chance. It moves as people trade, so early correct calls earn more.</li>
+            <li>Sell any time before the market resolves. The site editor settles each market by watching the show and checking public sources. If nothing qualifying happens in a market's window, it resolves No.</li>
+            <li><b>"That drama"</b> means the most-discussed controversy segment on โหนกระแส in the market's window, picked by the editor. Markets are about what happens next, never about who is right or whether anyone did something wrong, and they never name private individuals.</li>
+          </ul>
+          <p class="mk-fine">Play money only: no deposits, no payouts, no real-world value. Opening odds are editorial guesses, not data. A fan project, not affiliated with the show or its broadcaster, and not betting or financial advice.</p>
+        </div>
+      </aside>
+    </div>
+
+    <h3 class="pm-h">All markets</h3>
+    <div class="pm-list" id="mkGrid"></div>
+  </div>
+</section>
+
